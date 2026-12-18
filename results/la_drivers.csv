@@ -1,0 +1,6 @@
+feature,glm,boosted,correlation
+log_traffic,1.364,1.159,0.968
+freeway_share,1.088,1.098,-0.888
+principal_share,1.171,1.152,0.952
+wide_surface_share,1.037,1.028,0.905
+road_density,1.058,1.084,-0.036

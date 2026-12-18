@@ -1,0 +1,7 @@
+h3_resolution,territories,areas,model,deviance
+7,1154,48,one county rate,2934.2
+7,1154,48,GLM,2320.6
+7,1154,48,boosted model,2351.3
+6,250,48,one county rate,1745.3
+6,250,48,GLM,1216.5
+6,250,48,boosted model,1175.4

@@ -1,0 +1,7 @@
+term,coefficient,standard_error,low_95,high_95,dispersion
+const,6.8208,0.5931,5.6584,7.9832,2.1547
+log_traffic,-0.7168,0.0679,-0.8498,-0.5837,2.1547
+freeway_share,0.3173,0.1945,-0.0639,0.6984,2.1547
+principal_share,0.8581,0.1702,0.5246,1.1917,2.1547
+wide_surface_share,-0.479,0.2469,-0.963,0.005,2.1547
+road_density,0.0233,0.0091,0.0055,0.0411,2.1547

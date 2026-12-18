@@ -1,0 +1,13 @@
+h3_resolution,territories,crashes_2024,method,deviance_2024,squared_error_2024,median_credibility,minus_glm_own_record_low,minus_glm_own_record_high
+7,1154,723,one county rate,1295.087,1261.078,,206.549,405.316
+7,1154,723,GLM,1131.825,1154.743,,76.348,209.305
+7,1154,723,boosted model,1108.094,1097.873,,58.08,179.192
+7,1154,723,one county rate + own record,1064.098,953.08,0.615,37.929,109.0
+7,1154,723,GLM + own record,992.082,915.184,0.377,0.0,0.0
+7,1154,723,boosted model + own record,994.568,907.627,0.328,-7.421,11.886
+6,250,726,one county rate,493.252,2328.346,,141.112,342.811
+6,250,726,GLM,370.148,2035.359,,43.123,212.918
+6,250,726,boosted model,304.112,1472.824,,0.578,107.419
+6,250,726,one county rate + own record,289.019,900.979,0.725,6.815,55.346
+6,250,726,GLM + own record,258.231,845.303,0.493,0.0,0.0
+6,250,726,boosted model + own record,256.523,832.471,0.339,-12.788,9.008

@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "explainable-territory-rating"
+version = "0.1.0"
+description = "Explainable territory rating in Python: exposure-weighted road features, a Poisson GLM with credibility, a boosted model to compare and a breakdown of every territory factor."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "lovedata83" }]
+keywords = ["insurance", "territory rating", "GLM", "credibility", "explainable", "Shapley", "actuarial", "H3"]
+dependencies = ["geopandas>=1.0", "h3>=4.1", "numpy>=1.26", "pandas>=2.2", "pyarrow>=15", "requests>=2.31", "scikit-learn>=1.5", "shapely>=2.0", "statsmodels>=0.14.2"]
+
+[project.urls]
+Repository = "https://github.com/lovedata1983-hash/explainable-territory-rating"
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/territory_rating"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "README.md", "LICENSE", "DATA_LICENSE.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 180
+indent-width = 2
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B"]
